@@ -1,12 +1,12 @@
 {
-    "version": "1.15.1",
+    "version": "1.15.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xraph/forge/releases/download/v1.15.1/forge-1.15.1-windows-x86_64.zip",
+            "url": "https://github.com/xraph/forge/releases/download/v1.15.2/forge-1.15.2-windows-x86_64.zip",
             "bin": [
                 "forge.exe"
             ],
-            "hash": "6a96e8b4a2bad8f24751c8f13f6f81b00ce89a4ce61a7aabda9b748189c74c90"
+            "hash": "53a95cacbf276282947b50075474c25d09628a033b77538ec7f0693f4a078c6c"
         }
     },
     "homepage": "https://github.com/xraph/forge",
